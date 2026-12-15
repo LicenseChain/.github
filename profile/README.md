@@ -46,7 +46,7 @@ LicenseChain helps developers and businesses manage, validate, and track softwar
 - [Java SDK](https://github.com/LicenseChain/LicenseChain-Java-SDK) — [`io.github.licensechain:licensechain-java-sdk`](https://central.sonatype.com/artifact/io.github.licensechain/licensechain-java-sdk) (Maven Central)
 - [C# SDK](https://github.com/LicenseChain/LicenseChain-CSharp-SDK) — `LicenseChain.CSharp.SDK` (NuGet)
 - [VB.NET SDK](https://github.com/LicenseChain/LicenseChain-VB-SDK) — `LicenseChain.VB.SDK` (NuGet)
-- [Perl SDK](https://github.com/LicenseChain/LicenseChain-Perl-SDK)
+- [Perl SDK](https://github.com/LicenseChain/LicenseChain-Perl-SDK) — [`LicenseChain-SDK`](https://metacpan.org/dist/LicenseChain-SDK) / [`LicenseChain::SDK`](https://metacpan.org/pod/LicenseChain%3A%3ASDK) (MetaCPAN) **1.0.2**
 - [C++ SDK](https://github.com/LicenseChain/LicenseChain-CPP-SDK) — CMake from GitHub source
 
 ### Mobile, desktop & game
@@ -73,6 +73,9 @@ go get github.com/licensechain/licensechain-go-sdk
 
 # Rust
 cargo add licensechain
+
+# Perl
+cpanm LicenseChain::SDK
 
 # C# / .NET
 dotnet add package LicenseChain.CSharp.SDK
